@@ -33,7 +33,7 @@ async function enter(pw) {
   try {
     INDEX = await bankIndex(); INFO = chapterInfo(INDEX);
     INDEX.levels.forEach(l => { LEVEL[l.id] = l.name; l.subjects.forEach(s => { SUBJ[s.id] = s.name; }); });
-  } catch (e) { return 'প্রশ্নভান্ডারের তালিকা (bank/index.json) পাওয়া যায়নি।'; }
+  } catch (e) { return 'প্রশ্নভান্ডারের তালিকা (bank-index.json) পাওয়া যায়নি।'; }
   shell(tab);
   return true;
 }
